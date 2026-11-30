@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "quest": {
-    "desc": "Kalahkan 3 Laba-laba Merah di Hutan Berburu.",
+    "desc": "Kalahkan 3 Kelelawar di Hutan Berburu.",
     "kind": "kill",
-    "match": "Laba-laba Merah",
+    "match": "Kelelawar",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Laba-laba Merah"
+    "title": "Buru Kelelawar"
   }
 }
