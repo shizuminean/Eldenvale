@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "quest": {
-    "desc": "Kalahkan 3 Kelelawar di Hutan Berburu.",
+    "desc": "Kalahkan 3 Raja Slime di Hutan Berburu.",
     "kind": "kill",
-    "match": "Kelelawar",
+    "match": "Raja Slime",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Kelelawar"
+    "title": "Buru Raja Slime"
   }
 }
