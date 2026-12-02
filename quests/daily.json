@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "quest": {
-    "desc": "Kalahkan 3 Raja Slime di Hutan Berburu.",
+    "desc": "Kalahkan 3 Zombie di Hutan Berburu.",
     "kind": "kill",
-    "match": "Raja Slime",
+    "match": "Zombie",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Raja Slime"
+    "title": "Buru Zombie"
   }
 }
