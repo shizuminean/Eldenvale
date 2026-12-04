@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "quest": {
-    "desc": "Kalahkan 3 Zombie di Hutan Berburu.",
+    "desc": "Kalahkan 3 Golem Lumut di Hutan Berburu.",
     "kind": "kill",
-    "match": "Zombie",
+    "match": "Golem Lumut",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Zombie"
+    "title": "Buru Golem Lumut"
   }
 }
