@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "quest": {
-    "desc": "Kalahkan 3 Golem Lumut di Hutan Berburu.",
+    "desc": "Kalahkan 3 Raja Slime di Hutan Berburu.",
     "kind": "kill",
-    "match": "Golem Lumut",
+    "match": "Raja Slime",
     "need": 3,
     "xp": 60,
     "gold": 130,
     "item": null,
-    "title": "Buru Golem Lumut"
+    "title": "Buru Raja Slime"
   }
 }
